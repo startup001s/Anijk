@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-[#F6F7F4] text-[#12161E] antialiased selection:bg-[#0284C7] selection:text-white overflow-x-hidden;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Architectural Blueprint Grid Background */
+.blueprint-surface {
+  background-color: #F6F7F4;
+  background-image:
+    linear-gradient(to right, rgba(18, 22, 30, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(18, 22, 30, 0.045) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Crisp Studio Process Card */
+.blueprint-card {
+  background: #FFFFFF;
+  border: 1px solid rgba(18, 22, 30, 0.11);
+  box-shadow: 0 12px 28px -10px rgba(18, 22, 30, 0.07);
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+}
+
+.blueprint-card:hover {
+  transform: translateY(-4px);
+  border-color: #0284C7;
+  box-shadow: 0 22px 42px -12px rgba(2, 132, 199, 0.16);
+}
+
+/* Simulation Progress Sweep */
+@keyframes flow-scan {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(220%); }
+}
+
+.animate-flow-scan {
+  animation: flow-scan 1.35s ease-in-out infinite;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F6F7F4;
+}
+::-webkit-scrollbar-thumb {
+  background: #94A3B8;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #12161E;
+}
